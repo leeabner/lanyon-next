@@ -103,7 +103,7 @@ All of these go under `[params]` and all are optional.
 | `appleTouchIcon` | Touch icon, as a path under `static/` | none |
 | `fontAwesomeKit` | [Font Awesome](https://fontawesome.com) kit ID; needed for icons in social links | none |
 | `colorScheme` | `auto` follows the visitor's system setting; `light` or `dark` forces one | `auto` |
-| `copyButton` | Set to `false` to remove the "Copy" button on code blocks (the theme's only JavaScript) | `true` |
+| `copyButton` | Set to `false` to remove the copy button on code blocks (the theme's only JavaScript) | `true` |
 | `disableFonts` | Set to `true` to skip loading PT Serif and PT Sans from Google Fonts | `false` |
 | `customCSS` | List of extra stylesheets, as paths under `static/` | none |
 

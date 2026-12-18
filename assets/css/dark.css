@@ -242,3 +242,7 @@ a.pagination-item:hover {
 .copy-code.is-copied {
   color: #8fd19e;
 }
+
+.copy-code.is-failed {
+  color: #ef9aa2;
+}
