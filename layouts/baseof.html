@@ -26,5 +26,10 @@
 
     <label for="sidebar-checkbox" class="sidebar-toggle"></label>
     {{ partial "google_analytics.html" . }}
+    {{- /* Copy button for code blocks; turn off with params.copyButton = false. */}}
+    {{- if ne site.Params.copyButton false }}
+    {{- $js := resources.Get "js/copy-code.js" | minify | fingerprint }}
+    <script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
+    {{- end }}
   </body>
 </html>

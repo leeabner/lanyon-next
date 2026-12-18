@@ -559,3 +559,43 @@ a.pagination-item:hover {
 .layout-reverse.sidebar-overlay #sidebar-checkbox:checked ~ .sidebar {
   box-shadow: -.25rem 0 .5rem rgba(0,0,0,.1);
 }
+
+/*
+ * Copy button for code blocks (see assets/js/copy-code.js)
+ */
+.code-block {
+  position: relative;
+}
+.copy-code {
+  position: absolute;
+  top: .4rem;
+  right: .4rem;
+  padding: .2rem .55rem;
+  font: inherit;
+  font-size: .7rem;
+  line-height: 1.4;
+  color: #515151;
+  cursor: pointer;
+  background-color: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 3px;
+  opacity: 0;
+  transition: opacity .15s;
+}
+.code-block:hover .copy-code,
+.copy-code:focus-visible,
+.copy-code.is-copied {
+  opacity: 1;
+}
+.copy-code:hover {
+  background-color: #f9f9f9;
+}
+.copy-code.is-copied {
+  color: #2f7d48;
+}
+/* No hover on touch screens, so keep the button visible there. */
+@media (hover: none) {
+  .copy-code {
+    opacity: 1;
+  }
+}

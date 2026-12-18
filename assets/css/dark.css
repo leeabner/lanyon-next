@@ -227,3 +227,18 @@ a.pagination-item:hover {
 .highlight .vg,
 .highlight .vi { color: #a8d8d8; }
 .highlight .w { color: #5d636d; }
+
+/* Copy button */
+.copy-code {
+  color: #c5c9d0;
+  background-color: #1b1d21;
+  border-color: #3a3f47;
+}
+
+.copy-code:hover {
+  background-color: #33373e;
+}
+
+.copy-code.is-copied {
+  color: #8fd19e;
+}
